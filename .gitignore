@@ -1,0 +1,13 @@
+# Archivos compilados de Java
+bin/
+out/
+*.class
+
+# Configuraciones locales de Eclipse
+.settings/
+.classpath
+.project
+
+# Configuraciones locales de IntelliJ
+.idea/
+*.iml
